@@ -1,0 +1,8 @@
+.Rhistory
+.RData
+.Rproj.user/
+*.rds
+*.html
+*.xlsx
+*.pdf
+*.png
